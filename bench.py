@@ -7,6 +7,8 @@
 # This allows Verso's git history to track changes to the build process
 # together with changes to how Radar should measure it.
 # This copy is used to benchmark Verso revisions missing bench.py.
+# To adapt this script to new Verso features,
+# modify verso/bench/bench.py rather than this copy.
 
 import argparse
 import json
