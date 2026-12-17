@@ -35,7 +35,7 @@ def main() -> None:
     verso_bench_path = verso_dir / "bench" / "bench.py"
     if verso_bench_path.is_file():
         result = subprocess.run(
-            [sys.executable, str(verso_bench_path), str(args.output)] + rest,
+            [sys.executable, str(verso_bench_path), str(args.output), "--verso-dir", str(verso_dir)] + rest,
         )
     else:
         parent_dir = Path(__file__).resolve().parent
